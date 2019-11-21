@@ -7,11 +7,11 @@ Git 本身具有強大的分支管理功能，要開分支可以說是成本極�
 ![](https://wellwind.idv.tw/blog/2018/04/04/git-using-gitkraken-2-advanced/git-flow.png)
 
 ## 分支類型: 
-1. **master** 主支
-2. **hotfix** 補修支
-3. **release** 發布支
+1. **master** 主支 穩定版 tag
+2. **hotfix** 緊急修改支
+3. **release** 發布支(上線) 測試版 tag
 4. **develop** 開發支
-5. **feature** 特徵支
+5. **feature** 功能支
 
 ## 解說流程圖:
 簡單來說，整個工作分成兩個主要分支，分別是 **master** 與 **develop** ，而其他分支則是輔助這兩個分支用的。<br />
