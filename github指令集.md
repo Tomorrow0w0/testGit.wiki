@@ -118,7 +118,7 @@ commit ID = hash值(通常一個長字串，打前面4個字元即可找到)
    ` <place>` 可換成 `<source> : <destination>` => "遠端"分支名 : "本地"分支名<br />
                
 **3-2.** 若留白`<source>`<br />
-     ** 例如:**  `git fetch origin :bar` <br />
+     **例如:`git fetch origin :bar`** <br />
      會在本地上建立一個新的 bar branch。 <br />
      
 **4. git pull** <br />
